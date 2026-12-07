@@ -1,0 +1,16 @@
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  name: ceph-9-1-z2-respin-rc-snapshot-20261207-1005
+  namespace: ceph-tenant
+  labels:
+    test.appstudio.openshift.io/type: override
+spec:
+  application: ceph-9-1
+  components:
+    - name: rhceph-container-9-1
+      containerImage: quay.io/rhceph-ci/rhceph@sha256:9c19c31d46ffdc1e5ba225e35c3fea6ff1d0c5de98c1401caacdbeef6247094d
+      source:
+        git:
+          url: https://github.com/ibmstorage/rhceph-container
+          revision: 54fe1bece10c5d0238f38418592cfa04eee5df9e
