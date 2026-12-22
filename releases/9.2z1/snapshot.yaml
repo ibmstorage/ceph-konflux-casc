@@ -9,11 +9,11 @@ spec:
   application: ceph-9-2
   components:
     - name: rhceph-container-9-2
-      containerImage: quay.io/rhceph-ci/rhceph@sha256:8929c15a8ed071328a1027b8ca228a26af3897b46f753bdf039772e39475292a
+      containerImage: quay.io/rhceph-ci/rhceph@sha256:
       source:
         git:
           url: https://github.com/ibmstorage/rhceph-container.git
-          revision: 6840bdad5e6d28b901e6ef00f8873112536a9fc3
+          revision: 
     - name: snmp-notifier-9-2
       containerImage: quay.io/rhceph-ci/snmp-notifier@sha256:eea301e5be7ea1d0db9243edd1bc31419eb95dfa970ce1fc5d4f5401c883ec9d
       source:
@@ -33,11 +33,11 @@ spec:
           url: https://github.com/ibmstorage/grafana-container.git
           revision: f3801301347c7c4b91a2a60282207939ff3067aa
     - name: haproxy-9-2
-      containerImage: quay.io/rhceph-ci/haproxy@
+      containerImage: quay.io/rhceph-ci/haproxy@sha256:be1ac69025b11b31d1afcf6594baf260fabcc069dc4dc9248daef7e1609fdd6e
       source:
         git:
           url: https://github.com/ibmstorage/haproxy.git
-          revision: 
+          revision: 800f950f9d8c96b7b60e81133b4dbdbe684e78c7
     - name: alloy-9-2
       containerImage: quay.io/rhceph-ci/alloy@sha256:a4954e6f3a2a2c3c5d3379013cf12d11eaae51d718effb29e7a4c8d621aa838d
       source:
