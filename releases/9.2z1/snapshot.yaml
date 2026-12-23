@@ -9,11 +9,11 @@ spec:
   application: ceph-9-2
   components:
     - name: rhceph-container-9-2
-      containerImage: quay.io/rhceph-ci/rhceph@sha256:
+      containerImage: quay.io/rhceph-ci/rhceph@sha256:5421ce7abd4124bb0f67527e08fb0e0848fa4cd59546e2ff9f704051047dc2eb
       source:
         git:
           url: https://github.com/ibmstorage/rhceph-container.git
-          revision: 
+          revision: 89c0b6d2164ab62aed7a6b3f8866416eb72b345a
     - name: snmp-notifier-9-2
       containerImage: quay.io/rhceph-ci/snmp-notifier@sha256:eea301e5be7ea1d0db9243edd1bc31419eb95dfa970ce1fc5d4f5401c883ec9d
       source:
