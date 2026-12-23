@@ -1,7 +1,7 @@
 apiVersion: appstudio.redhat.com/v1alpha1
 kind: Snapshot
 metadata:
-  name: ceph-9-2-z1-rc-1-release
+  name: ceph-9-2-z1-rc-3-release
   namespace: ceph-tenant
   labels:
     test.appstudio.openshift.io/type: override
@@ -44,7 +44,7 @@ spec:
         git:
           url: https://github.com/ibmstorage/alloy-container.git
           revision: c6d7a2d8d9faeb668657224deeae58b6d9a0fe2f
-    - name: oauth2-proxy-9-0
+    - name: oauth2-proxy-9-2
       containerImage: quay.io/rhceph-ci/oauth2-proxy@sha256:76c00818d079afa431f53ac47eebd8de70db03d2565b8565b3fc55d6a0b44e35
       source:
         git:
