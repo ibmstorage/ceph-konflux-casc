@@ -1,0 +1,52 @@
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  name: ceph-9-2-z1-rc-3-release
+  namespace: ceph-tenant
+  labels:
+    test.appstudio.openshift.io/type: override
+spec:
+  application: ceph-9-2
+  components:
+    - name: rhceph-container-9-2
+      containerImage: quay.io/rhceph-ci/rhceph@sha256:5421ce7abd4124bb0f67527e08fb0e0848fa4cd59546e2ff9f704051047dc2eb
+      source:
+        git:
+          url: https://github.com/ibmstorage/rhceph-container.git
+          revision: 89c0b6d2164ab62aed7a6b3f8866416eb72b345a
+    - name: snmp-notifier-9-2
+      containerImage: quay.io/rhceph-ci/snmp-notifier@sha256:eea301e5be7ea1d0db9243edd1bc31419eb95dfa970ce1fc5d4f5401c883ec9d
+      source:
+        git:
+          url: https://github.com/ibmstorage/snmp-notifier-container.git
+          revision: 6b7c09fa5c44a52f66265eb0b88f5377afa9815a
+    - name: keepalived-9-2
+      containerImage: quay.io/rhceph-ci/keepalived@sha256:bc8b92b143e60f4a449fc06bda310971f4930e66b94691ca7c1cf121d1f7c595
+      source:
+        git:
+          url: https://github.com/ibmstorage/keepalived.git
+          revision: 9ad39966174710b5b6cf0f86364826a9f4747eae
+    - name: grafana-9-2
+      containerImage: quay.io/rhceph-ci/grafana@sha256:fee195ec2da2bc7ddb31ef2b77b2b259ff4be13a33df6e165275467f7bf7f90f
+      source:
+        git:
+          url: https://github.com/ibmstorage/grafana-container.git
+          revision: f3801301347c7c4b91a2a60282207939ff3067aa
+    - name: haproxy-9-2
+      containerImage: quay.io/rhceph-ci/haproxy@sha256:be1ac69025b11b31d1afcf6594baf260fabcc069dc4dc9248daef7e1609fdd6e
+      source:
+        git:
+          url: https://github.com/ibmstorage/haproxy.git
+          revision: 800f950f9d8c96b7b60e81133b4dbdbe684e78c7
+    - name: alloy-9-2
+      containerImage: quay.io/rhceph-ci/alloy@sha256:a4954e6f3a2a2c3c5d3379013cf12d11eaae51d718effb29e7a4c8d621aa838d
+      source:
+        git:
+          url: https://github.com/ibmstorage/alloy-container.git
+          revision: c6d7a2d8d9faeb668657224deeae58b6d9a0fe2f
+    - name: oauth2-proxy-9-2
+      containerImage: quay.io/rhceph-ci/oauth2-proxy@sha256:76c00818d079afa431f53ac47eebd8de70db03d2565b8565b3fc55d6a0b44e35
+      source:
+        git:
+          url: https://github.com/ibmstorage/oauth2-proxy-container.git
+          revision: 9e7e426f4235cce27f0cd2434a0a2f33c0e5bbfb
